@@ -1,0 +1,19 @@
+{
+	"variants": {
+	  "facing=east": {
+		"model": "lpsm_more_pumpkins:block/lowercase_k_jack_o_lantern",
+		"y": 90
+	  },
+	  "facing=north": {
+		"model": "lpsm_more_pumpkins:block/lowercase_k_jack_o_lantern"
+	  },
+	  "facing=south": {
+		"model": "lpsm_more_pumpkins:block/lowercase_k_jack_o_lantern",
+		"y": 180
+	  },
+	  "facing=west": {
+		"model": "lpsm_more_pumpkins:block/lowercase_k_jack_o_lantern",
+		"y": 270
+	  }
+	}
+  }

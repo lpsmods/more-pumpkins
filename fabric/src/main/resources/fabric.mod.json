@@ -17,16 +17,19 @@
     "entrypoints": {
         "main": [
             "dev.lpsmods.morepumpkins.MorePumpkins"
-        ],
-        "fabric-datagen": [
-            "dev.lpsmods.morepumpkins.datagen.ModDatagenHandler"
         ]
     },
     "depends": {
         "fabricloader": ">=${fabric_loader_version}",
         "fabric-api": "*",
         "minecraft": "${minecraft_version}",
-        "java": ">=${java_version}"
+        "java": ">=${java_version}",
+        "framework": ">=${framework_version}"
+    },
+    "custom": {
+        "framework": {
+            "containers": ["dev.lpsmods.morepumpkins.core"]
+        }
     }
 }
   

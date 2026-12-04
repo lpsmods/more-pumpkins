@@ -12,7 +12,7 @@ import java.util.List;
  * Author: legopitstop
  */
 public class Constants {
-	public static final String MOD_ID = "morepumpkin";
+	public static final String MOD_ID = "lpsm_more_pumpkins";
 	public static final String MOD_NAME = "More Pumpkins";
 	public static final Logger LOG = LoggerFactory.getLogger(MOD_NAME);
 	public static final List<ResourceLocation> VARIANTS = getVariants();

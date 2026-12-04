@@ -9,10 +9,10 @@ Happy Halloween!
 
 ## Mod Data
 
-| Key       | Value           |
-| --------- |-----------------|
-| namespace | `morepumpkin`   |
-| slug      | `more-pumpkins` |
+| Key       | Value                |
+| --------- |----------------------|
+| namespace | `lpsm_more_pumpkins` |
+| slug      | `more-pumpkins`      |
 
 ## Loaders
 
