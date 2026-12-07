@@ -14,14 +14,6 @@ Happy Halloween!
 | namespace | `lpsm_more_pumpkins` |
 | slug      | `more-pumpkins`      |
 
-## Loaders
-
-- Bedrock
-- Data Pack
-- Fabric
-- Forge
-- NeoForge
-
 ## LINKS
 
 - [Download](https://www.curseforge.com/minecraft/mc-mods/more-pumpkins)
