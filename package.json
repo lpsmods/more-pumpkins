@@ -3,6 +3,7 @@
   "private": true,
   "devDependencies": {
     "@minecraft/core-build-tasks": "5.7.0",
+    "@types/pako": "^2.0.4",
     "@typescript-eslint/eslint-plugin": "8.53.0",
     "eslint-plugin-minecraft-linting": "2.0.12",
     "prettier": "3.8.0",
@@ -20,13 +21,14 @@
     "enablemcpreviewloopback": "CheckNetIsolation.exe LoopbackExempt -a -p=S-1-15-2-424268864-5579737-879501358-346833251-474568803-887069379-4040235476"
   },
   "dependencies": {
-    "@lpsmods/mc-utils": "^0.0.8",
+    "@lpsmods/mc-utils": "^1.0.0",
     "@lpsmods/mcaddon-bridge": "^0.0.1",
     "@minecraft/math": "^2.2.8",
     "@minecraft/server": "^2.2.0",
     "@minecraft/server-ui": "^2.0.0",
     "@minecraft/vanilla-data": "^1.21.101",
     "molang": "^2.0.1",
+    "pako": "^2.1.0",
     "superstruct": "^2.0.2"
   }
 }

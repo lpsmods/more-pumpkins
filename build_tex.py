@@ -50,9 +50,11 @@ def build(output, subfolders=True):
 
             dir = os.path.join(output, variant["name"]) if subfolders else output
             os.makedirs(dir, exist_ok=True)
-            fp = os.path.join(
-                dir, variant["filename"].replace("NAME", name).replace("default_", "")
-            )
+            # fp = os.path.join(
+            #     dir, variant["filename"].replace("NAME", name).replace("default_", "")
+            # )
+            fname = variant["filename"].replace("NAME", name).replace("default_", "")
+            fp = os.path.join(dir, fname.replace('pale_', '').replace('_soul_jack_o_lantern', '').replace('_redstone_jack_o_lantern', '').replace('_copper_jack_o_lantern', '').replace('_jack_o_lantern', ''))
 
             print(fp)
 

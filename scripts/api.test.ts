@@ -8,9 +8,9 @@ function worldLoad() {
 
     // Register recipe
     const recipe = {
-        name: "wiki:test",
-        group: 'custom',
-        convert: "c.is_pale ? 'diorite' : 'stone'"
+      name: "wiki:test",
+      group: "custom",
+      convert: "c.is_pale ? 'diorite' : 'stone'",
     };
     myPack.call(world, "register_carving_knife_recipe", recipe);
   });

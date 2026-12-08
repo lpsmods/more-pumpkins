@@ -10,15 +10,12 @@ import {
   Direction,
 } from "@minecraft/server";
 import {
-  ActionForm,
-  ActionFormHandler,
   ItemUtils,
   ItemBaseComponent,
   AddonUtils,
   BlockUtils,
   MolangUtils,
   DirectionUtils,
-  Identifier,
 } from "@lpsmods/mc-utils";
 
 import { PROJECT_ID } from "../constants";
@@ -114,7 +111,7 @@ export class CarvingKnifeComponent extends ItemBaseComponent implements ItemCust
         form.buttons.unshift({
           icon: `textures/lpsm/more_pumpkins/ui/patterns/${patterns[0].name}.png`,
           label: `menu.carving_knife.group.${group}`,
-          onClick(cEvent) {
+          onClick() {
             const form: ActionForm = {
               title: `menu.carving_knife.group.${group}`,
               body: {

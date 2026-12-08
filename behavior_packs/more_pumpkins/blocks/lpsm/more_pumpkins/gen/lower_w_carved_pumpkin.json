@@ -2,7 +2,7 @@
   "format_version": "1.21.110",
   "minecraft:block": {
     "description": {
-      "identifier": "lpsm_more_pumpkins:lower_w_carved_pumpkin",
+      "identifier": "lpsm_more_pumpkins:pale_lower_w_carved_pumpkin_carved_pumpkin",
       "traits": {
         "minecraft:placement_direction": {
           "enabled_states": ["minecraft:cardinal_direction"],
@@ -11,7 +11,7 @@
       },
       "menu_category": {
         "category": "nature",
-        "group": "lpsm_more_pumpkins:itemGroup.name.carved_pumpkin"
+        "group": "lpsm_more_pumpkins:itemGroup.name.pale_carved_pumpkin"
       }
     },
     "components": {
@@ -24,26 +24,23 @@
         "explosion_resistance": 1
       },
       "minecraft:geometry": "minecraft:geometry.full_block",
-      "minecraft:map_color": "#D87F33",
+      "minecraft:map_color": "#999999",
       "minecraft:material_instances": {
         "*": {
-          "texture": "minecraft:pumpkin_side",
-          "face_dimming": true
+          "texture": "lpsm_more_pumpkins:pale_pumpkin_side"
         },
         "south": {
-          "texture": "lpsm_more_pumpkins:lower_w_carved_pumpkin",
+          "texture": "lpsm_more_pumpkins:pale_lower_w_carved_pumpkin_carved_pumpkin",
           "face_dimming": true
         },
         "up": {
-          "texture": "minecraft:pumpkin_top",
-          "face_dimming": true
+          "texture": "lpsm_more_pumpkins:pale_pumpkin_top"
         },
         "down": {
-          "texture": "minecraft:pumpkin_top",
-          "face_dimming": true
+          "texture": "lpsm_more_pumpkins:pale_pumpkin_top"
         }
       },
-      "tag:lpsm_more_pumpkins:carved_pumpkin": {}
+      "tag:lpsm_more_pumpkins:pale_carved_pumpkin": {}
     },
     "permutations": [
       {

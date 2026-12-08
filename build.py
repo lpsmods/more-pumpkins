@@ -1,6 +1,6 @@
 # Generates behavior and resource pack files.
 from os import path
-import dotenv
+import dotenv # python-dotenv
 import os
 import glob
 import json
@@ -138,7 +138,9 @@ for texture in textures:
 for texture in textures:
     pth, ext = path.splitext(path.relpath(texture, texture_root))
     name = path.basename(pth)
-    id = f"lpsm_more_pumpkins:{name}"
+    
+    suffix = path.dirname(pth).replace('pale_', '')
+    id = f"lpsm_more_pumpkins:pale_{name}_{suffix}" if 'pale' in pth else f'lpsm_more_pumpkins:{name}_{suffix}'
     type = get_type(id)
     pattern = get_pattern(id)
     mat = get_material(id)
