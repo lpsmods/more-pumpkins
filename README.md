@@ -10,7 +10,7 @@ Adds new carved pumpkins to your world!
 
 This repository has multiple branches for each platform this Minecraft mod supports.
 
-- [`1.21.1`](https://github.com/lpsmods/more-pumpkins/tree/1.21.1)
+- [`1.21`](https://github.com/lpsmods/more-pumpkins/tree/1.21)
 - [`bedrock`](https://github.com/lpsmods/more-pumpkins/tree/bedrock)
 
 ### Translators
@@ -22,10 +22,10 @@ The folders below contain the localization files for each supported edition and 
 
 ## Mod Data
 
-| Key           | Value           |
-| ------------- | --------------- |
-| namespace     | `lpsm_mp`       |
-| more-pumpkins | `more-pumpkins` |
+| Key           | Value                |
+| ------------- | -------------------- |
+| namespace     | `lpsm_more_pumpkins` |
+| more-pumpkins | `more-pumpkins`      |
 
 ## LINKS
 
