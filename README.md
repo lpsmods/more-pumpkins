@@ -22,10 +22,10 @@ The folders below contain the localization files for each supported edition and 
 
 ## Mod Data
 
-| Key           | Value                |
-| ------------- | -------------------- |
-| namespace     | `lpsm_more_pumpkins` |
-| more-pumpkins | `more-pumpkins`      |
+| Key           | Value           |
+| ------------- | --------------- |
+| namespace     | `lpsm_mp`       |
+| more-pumpkins | `more-pumpkins` |
 
 ## LINKS
 
