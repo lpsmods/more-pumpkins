@@ -9,14 +9,7 @@ import {
   world,
   Direction,
 } from "@minecraft/server";
-import {
-  ItemUtils,
-  ItemBaseComponent,
-  AddonUtils,
-  BlockUtils,
-  MolangUtils,
-  DirectionUtils,
-} from "@lpsmods/mc-utils";
+import { ItemUtils, ItemBaseComponent, AddonUtils, BlockUtils, MolangUtils, DirectionUtils } from "@lpsmods/mc-utils";
 
 import { PROJECT_ID } from "../constants";
 import { CarvingKnifeRecipe, carvingKnifeRecipes } from "../recipe/carving_knife";
