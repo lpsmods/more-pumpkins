@@ -1,4 +1,4 @@
-import { Icon, Pages } from "@lpsmods/mc-utils";
+import { Pages, Icon } from "@lpsmods/mc-common";
 import { blocks } from "./blocks";
 import { changelogs } from "./changelogs";
 import { items } from "./items";

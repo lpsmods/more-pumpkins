@@ -67,4 +67,4 @@ def build(output, subfolders=True):
             res.save(fp)
 
 
-build("resource_packs/more_pumpkins/textures/lpsm/more_pumpkins/blocks", True)
+build("resource_packs/more_pumpkins/textures/lpsm_mp/blocks", True)

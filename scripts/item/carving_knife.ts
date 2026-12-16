@@ -13,6 +13,7 @@ import { ItemUtils, ItemBaseComponent, AddonUtils, BlockUtils, MolangUtils, Dire
 
 import { PROJECT_ID } from "../constants";
 import { CarvingKnifeRecipe, carvingKnifeRecipes } from "../recipe/carving_knife";
+import { ActionForm, ActionFormHandler } from "@lpsmods/mc-common";
 
 export type patternMap = { [key: string]: string };
 
@@ -53,7 +54,7 @@ export class CarvingKnifeComponent extends ItemBaseComponent implements ItemCust
     event.hitBlock.setPermutation(perm);
     const loot = isPale ? "pale_pumpkin" : "pumpkin";
     const { x, y, z } = event.hitBlock.location;
-    dim.runCommand(`loot spawn ${x} ${y} ${z} loot "loot_tables/lpsm/more_pumpkins/carve/${loot}.json"`);
+    dim.runCommand(`loot spawn ${x} ${y} ${z} loot "loot_tables/lpsm_mp/carve/${loot}.json"`);
     dim.playSound("pumpkin.carve", event.hitBlock.location);
     ItemUtils.applyDamage(event.damagingEntity, itemStack);
   }
@@ -90,7 +91,7 @@ export class CarvingKnifeComponent extends ItemBaseComponent implements ItemCust
           groups[pattern.group].push(pattern);
           continue;
         }
-        const icon = `textures/lpsm/more_pumpkins/ui/patterns/${pattern.name.replace(/:/gm, "_")}.png`;
+        const icon = `textures/lpsm_mp/ui/patterns/${pattern.name.replace(/:/gm, "_")}.png`;
         form.buttons.push({
           icon: icon,
           label: `menu.carving_knife.pattern.${pattern.name}`,
@@ -102,7 +103,7 @@ export class CarvingKnifeComponent extends ItemBaseComponent implements ItemCust
 
       for (const [group, patterns] of Object.entries(groups)) {
         form.buttons.unshift({
-          icon: `textures/lpsm/more_pumpkins/ui/patterns/${patterns[0].name}.png`,
+          icon: `textures/lpsm_mp/ui/patterns/${patterns[0].name}.png`,
           label: `menu.carving_knife.group.${group}`,
           onClick() {
             const form: ActionForm = {
@@ -119,7 +120,7 @@ export class CarvingKnifeComponent extends ItemBaseComponent implements ItemCust
               },
               buttons: patterns.map((p) => {
                 return {
-                  icon: `textures/lpsm/more_pumpkins/ui/patterns/${p.name}.png`,
+                  icon: `textures/lpsm_mp/ui/patterns/${p.name}.png`,
                   label: `menu.carving_knife.pattern.${p.name}`,
                   onClick() {
                     changePattern(p.name);
